@@ -11,7 +11,7 @@ __pycache__
 
 # Django
 media/
-migrations/
+migrations/*
 db.sqlite3
 fixtures/
 var/
@@ -20,4 +20,3 @@ var/
 bin/
 gunicorn_config.py
 gunicorn.log
-
